@@ -1,102 +1,78 @@
-\# FocusOne – Student Focus \& Distraction Analysis
+# FocusOne – Student Focus & Distraction Analysis
 
-
-
-\## Overview
+## Overview
 
 FocusOne is a computer vision-based student monitoring prototype that analyzes observable facial and head behaviours during study sessions.
 
+It aims to identify behavioural patterns associated with focus and distraction using real-time facial analysis.
 
+## Features
 
-\## Features
+- Real-time face landmark detection
+- Head direction tracking
+- Eye closure detection
+- Head nod counting
+- Focus and distraction score estimation
+- Live monitoring dashboard
+- Automatic CSV session reports
 
-\- Real-time face landmark detection
+## Technologies Used
 
-\- Head direction tracking
+- Python
+- OpenCV
+- MediaPipe
+- NumPy
 
-\- Eye closure detection
+## Project Structure
 
-\- Head nod counting
+```text
+FocusOne/
+│
+├── app.py
+├── face_landmarker.task
+├── requirements.txt
+└── .gitignore
+```
 
-\- Focus and distraction score estimation
+## Installation and Setup
 
-\- Live monitoring dashboard
+### 1. Clone the repository
 
-\- Automatic CSV session reports
+```bash
+git clone https://github.com/Parv-mahawar/Student-Focus-Distraction-Analysis.git
+```
 
+### 2. Navigate to the project folder
 
+```bash
+cd Student-Focus-Distraction-Analysis
+```
 
-\## Technologies Used
+### 3. Install dependencies
 
-\- Python
+```bash
+pip install -r requirements.txt
+```
 
-\- OpenCV
+### 4. Run the application
 
-\- MediaPipe
+```bash
+python app.py
+```
 
-\- NumPy
+## Limitations
 
+Focus and distraction scores are heuristic estimates based on observable facial and head behaviours. They do not directly measure a student's actual mental concentration.
 
+## Future Scope
 
-\## Project Structure
+- Improved phone detection integration
+- More robust behavioural analysis
+- Session analytics and visualization
+- Machine learning-based temporal analysis
 
-\- `app.py` – Main application
+## Author
 
-\- `face\_landmarker.task` – Face landmark model
-
-\- `requirements.txt` – Project dependencies
-
-
-
-\## Installation
-
-
-
-1\. Clone the repository:
-
-&#x20;  `git clone https://github.com/Parv-mahawar/Student-Focus-Distraction-Analysis.git`
-
-
-
-2\. Navigate into the project folder.
-
-
-
-3\. Install dependencies:
-
-&#x20;  `pip install -r requirements.txt`
-
-
-
-4\. Run the application:
-
-&#x20;  `python app.py`
-
-
-
-\## Limitations
-
-Focus scores are heuristic estimates based on observable behaviours. They do not directly measure a student's actual mental concentration.
-
-
-
-\## Future Scope
-
-\- Improved phone detection integration
-
-\- Advanced behavioural analysis
-
-\- Session analytics and visualization
-
-\- Machine learning-based temporal analysis
-
-
-
-\## Author
-
-Parv Mahawar  
+**Parv Mahawar**
 
 B.Tech – Artificial Intelligence
-
-
-
